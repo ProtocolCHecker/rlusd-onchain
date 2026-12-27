@@ -1,0 +1,13 @@
+Block 26,717,884 (2026-12-26 23:45 UTC)
+RLUSD totalSupply on Ethereum: 2,441,420,977.95
+
+Sentora x Spark RLUSD (sxsRLUSD)  0xfc8c624b6080a0a780583799f2a862de936f6e22
+  total assets 500.0M | idle on vault 463.7M (92.7%) | allocated via adapters 36.3M | liquidity adapter set: False
+Sentora RLUSD Main (senRLUSDv2)  0x6dc58a0fdfc8d694e571dc59b9a52eeea780e6bf
+  total assets 273.6M | idle on vault 115.9M (42.3%) | allocated via adapters 157.8M | liquidity adapter set: False
+
+Idle RLUSD in the two vaults: 579.6M = 23.7% of Ethereum supply
+
+Spark ALMProxy (Sky)           46.4M  (1.90%)
+Morpho Blue                    22.5M  (0.92%)
+Uniswap v4 PoolManager         31.6M  (1.29%)
